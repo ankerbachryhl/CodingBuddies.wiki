@@ -8,7 +8,7 @@ I don't know if this is a plan :worried: But this is the features we want to hav
 2) User can see recommended friends
 3) User can chat
 
-@mrvovanness have started working on number 1 :thumbsup:
+I have made a demo of the first one :+1: 
 
 This is the static pages that we need to make first in html & css:
 
